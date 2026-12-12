@@ -112,7 +112,7 @@
 
   /* ---------- journey stepper fill ---------- */
   function initStepper() {
-    var list = document.querySelector('.stepper'), bar = document.querySelector('.stepper__bar');
+    var list = document.querySelector('.timeline'), bar = document.querySelector('.timeline__spine');
     if (!list || !bar) return;
     function update() {
       var r = list.getBoundingClientRect(), vh = window.innerHeight;

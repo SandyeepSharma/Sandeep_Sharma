@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261212b">
+  <link rel="stylesheet" href="css/style.css?v=20261212c">
 </head>
 <body>
 
@@ -209,20 +209,73 @@
         <span class="badge reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 10 8l4 6 2-3 4 9z"/></svg>My journey</span>
         <h2 class="h-section heading-gradient reveal">From Engineering<br>to Agentic AI.</h2>
       </div>
-      <div class="journey__body">
-        <div class="journey__visual" aria-hidden="true"><canvas class="globe" data-globe="journey"></canvas></div>
-        <ol class="stepper">
-          <li class="stepper__bar" aria-hidden="true"><span></span></li>
-          <li class="step"><i>1</i><div><small>2012 &ndash; 2016</small><h3>BTech, Electrical Engineering</h3><p>India. Where the love for systems and problem-solving began.</p></div></li>
-          <li class="step"><i>2</i><div><small>2016 &ndash; 2019</small><h3>Tata Consultancy Services</h3><p>Data Scientist &amp; Analyst. FAQ chatbots, fraud anomaly detection and an AI product for fault and impact analysis.</p></div></li>
-          <li class="step"><i>3</i><div><small>2019 &ndash; 2020</small><h3>MTU Cork &mdash; MSc Data Science &amp; Analytics</h3><p>Moved to Ireland and went deep on machine learning and analytics.</p></div></li>
-          <li class="step"><i>4</i><div><small>2020 &ndash; 2022</small><h3>Dell Technologies</h3><p>Senior Data Analyst &amp; Scientist. BERT and LDA for customer insight, forum routing and an early-warning system.</p></div></li>
-          <li class="step"><i>5</i><div><small>2022 &ndash; 2024</small><h3>Johnson Controls</h3><p>Led data science for fire-detection SaaS: RAG chatbot, BART summarisation and BERT classifiers.</p></div></li>
-          <li class="step"><i>6</i><div><small>2024 &ndash; 2026</small><h3>PepsiCo</h3><p>Supply-chain data science. Demand forecasting across 15+ markets and a fine-tuned business chatbot.</p></div></li>
-          <li class="step"><i>7</i><div><small>2026</small><h3>Mavarick</h3><p>Lead AI Engineer. End-to-end GenAI decarbonisation platform with RAG and a constraint engine.</p></div></li>
-          <li class="step step--now"><i>8</i><div><small>2026 &ndash; Present</small><h3>OpenText</h3><p>Principal AI Engineer, building AI agents and agentic workflows for the enterprise.</p></div></li>
-        </ol>
-      </div>
+      <ol class="timeline">
+        <li class="timeline__spine" aria-hidden="true"><span></span></li>
+          <li class="tl-item tl-item--edu reveal">
+            <span class="tl-node" aria-hidden="true"></span>
+            <article class="tl-card">
+              <header><span class="tl-mono" aria-hidden="true">BT</span><div><h3>BTech, Electrical Engineering</h3><p class="tl-role">Education &middot; India</p></div><time>2012 &ndash; 2016</time></header>
+              <p class="tl-desc">Where the love for systems and problem-solving began.</p>
+              <div class="tl-chips"><span>Engineering</span><span>Problem solving</span></div>
+            </article>
+          </li>
+          <li class="tl-item tl-item--work reveal">
+            <span class="tl-node" aria-hidden="true"></span>
+            <article class="tl-card">
+              <header><span class="tl-mono" aria-hidden="true">TCS</span><div><h3>Tata Consultancy Services</h3><p class="tl-role">Data Scientist &amp; Analyst</p></div><time>2016 &ndash; 2019</time></header>
+              <p class="tl-desc">FAQ chatbots, fraud anomaly detection and an AI product for fault and impact analysis.</p>
+              <div class="tl-chips"><span>Chatbots</span><span>Anomaly detection</span><span>SVM</span></div>
+            </article>
+          </li>
+          <li class="tl-item tl-item--edu reveal">
+            <span class="tl-node" aria-hidden="true"></span>
+            <article class="tl-card">
+              <header><span class="tl-mono" aria-hidden="true">MTU</span><div><h3>MTU Cork, Ireland</h3><p class="tl-role">MSc Data Science &amp; Analytics</p></div><time>2019 &ndash; 2020</time></header>
+              <p class="tl-desc">Moved to Ireland and went deep on machine learning and analytics.</p>
+              <div class="tl-chips"><span>Machine learning</span><span>Analytics</span></div>
+            </article>
+          </li>
+          <li class="tl-item tl-item--work reveal">
+            <span class="tl-node" aria-hidden="true"></span>
+            <article class="tl-card">
+              <header><span class="tl-mono" aria-hidden="true">D</span><div><h3>Dell Technologies</h3><p class="tl-role">Senior Data Analyst &amp; Scientist</p></div><time>2020 &ndash; 2022</time></header>
+              <p class="tl-desc">BERT and LDA for customer insight, forum routing and an early-warning system.</p>
+              <div class="tl-chips"><span>BERT</span><span>LDA</span><span>BiLSTM</span></div>
+            </article>
+          </li>
+          <li class="tl-item tl-item--work reveal">
+            <span class="tl-node" aria-hidden="true"></span>
+            <article class="tl-card">
+              <header><span class="tl-mono" aria-hidden="true">JCI</span><div><h3>Johnson Controls</h3><p class="tl-role">Data Scientist &amp; Analyst</p></div><time>2022 &ndash; 2024</time></header>
+              <p class="tl-desc">Led data science for fire-detection SaaS: RAG chatbot, BART summarisation and BERT classifiers.</p>
+              <div class="tl-chips"><span>RAG</span><span>Mistral 7B</span><span>BART</span></div>
+            </article>
+          </li>
+          <li class="tl-item tl-item--work reveal">
+            <span class="tl-node" aria-hidden="true"></span>
+            <article class="tl-card">
+              <header><span class="tl-mono" aria-hidden="true">P</span><div><h3>PepsiCo</h3><p class="tl-role">Supply Chain Data Scientist</p></div><time>2024 &ndash; 2026</time></header>
+              <p class="tl-desc">Demand forecasting across 15+ markets and a fine-tuned business chatbot.</p>
+              <div class="tl-chips"><span>Forecasting</span><span>XGBoost</span><span>LoRA</span></div>
+            </article>
+          </li>
+          <li class="tl-item tl-item--work reveal">
+            <span class="tl-node" aria-hidden="true"></span>
+            <article class="tl-card">
+              <header><span class="tl-mono" aria-hidden="true">M</span><div><h3>Mavarick</h3><p class="tl-role">Lead AI Engineer</p></div><time>2026</time></header>
+              <p class="tl-desc">End-to-end GenAI decarbonisation platform with RAG and a constraint engine.</p>
+              <div class="tl-chips"><span>GPT-4o</span><span>RAG</span><span>FastAPI</span></div>
+            </article>
+          </li>
+          <li class="tl-item tl-item--now reveal">
+            <span class="tl-node" aria-hidden="true"></span>
+            <article class="tl-card">
+              <header><span class="tl-mono" aria-hidden="true">OT</span><div><h3>OpenText</h3><p class="tl-role">Principal AI Engineer</p></div><time>2026 &ndash; Now</time></header>
+              <p class="tl-desc">Building AI agents and agentic workflows for the enterprise.</p>
+              <div class="tl-chips"><span>AI agents</span><span>Agentic workflows</span><span>MCP</span></div>
+            </article>
+          </li>
+      </ol>
     </section>
 
     <!-- ============ AI ORB / CHAT ============ -->
@@ -346,7 +399,7 @@
     </div>
   </footer>
 
-  <script src="js/globe.js?v=20261212b" defer></script>
-  <script src="js/main.js?v=20261212b" defer></script>
+  <script src="js/globe.js?v=20261212c" defer></script>
+  <script src="js/main.js?v=20261212c" defer></script>
 </body>
 </html>
