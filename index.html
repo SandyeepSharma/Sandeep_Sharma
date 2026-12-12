@@ -3,330 +3,346 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sandeep Sharma — Principal AI Developer/Engineer</title>
-  <meta name="description" content="Principal AI Developer/Engineer building production GenAI, RAG and agentic systems.">
+  <title>Sandeep Sharma — Principal AI Engineer</title>
+  <meta name="description" content="Sandeep Sharma, Principal AI Engineer at OpenText, building AI agents, RAG pipelines and production GenAI systems.">
+  <meta name="theme-color" content="#05070d">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="nav-progress"></div>
-  <nav class="nav">
-    <a href="#hero" class="nav-logo"><span class="dot"></span>SANDEEP</a>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-    <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <a href="resume.pdf" class="nav-cta" download>Resume</a>
-  </nav>
 
-  <header class="hero" id="hero">
-    <div class="hero-aurora" aria-hidden="true"></div>
-    <div class="hero-grain" aria-hidden="true"></div>
-    <canvas id="hero-canvas" aria-hidden="true"></canvas>
-
-    <div class="hero-orb hero-orb--1" aria-hidden="true"></div>
-    <div class="hero-orb hero-orb--2" aria-hidden="true"></div>
-    <div class="hero-orb hero-orb--3" aria-hidden="true"></div>
-
-    <div class="hero-content">
-      <span class="hero-pill">● Principal AI Developer/Engineer @ OpenText</span>
-      <h1 class="hero-title">Sandeep <span class="hl">Sharma</span></h1>
-      <p class="hero-sub">Principal AI Developer/Engineer building AI agents and production GenAI systems.</p>
-      <a href="#work" class="hero-cta">See the Work →</a>
-    </div>
-
-    <div class="hero-terminal" aria-hidden="true">
-      <div class="hero-terminal__bar">
-        <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
-      </div>
-      <div class="hero-terminal__body" id="hero-terminal-body"></div>
-    </div>
-
-    <div class="hero-scrollcue"><span class="ring">↓</span> scroll</div>
-
-    <div class="hero-dashboard">
-      <div class="hero-dashboard__head">
-        <span class="hero-dashboard__title"><span class="sq"></span>Open Source</span>
-        <span class="hero-dashboard__badge">GITHUB</span>
-      </div>
-      <div class="hero-dashboard__rows">
-        <a class="hero-dashboard__row" href="https://github.com/SandyeepSharma/api-to-mcp" target="_blank" rel="noopener"><span class="name">api-to-mcp</span><span class="meta">LangGraph · MCP</span><span class="score">↗</span></a>
-        <a class="hero-dashboard__row" href="https://github.com/SandyeepSharma/Resume-Screening" target="_blank" rel="noopener"><span class="name">Resume-Screening</span><span class="meta">NLP · Python</span><span class="score">↗</span></a>
-      </div>
+  <!-- ============ TOP BAR (scrolls away) ============ -->
+  <header class="topbar">
+    <a href="#hero" class="brand" aria-label="Sandeep Sharma, home">
+      <span class="brand__mark">S</span><span class="brand__name">SANDEEP<span>SHARMA</span></span>
+    </a>
+    <div class="topbar__actions">
+      <a class="btn btn--ghost btn--sm" href="resume.pdf" download>Resume</a>
+      <a class="btn btn--glow btn--sm" href="#contact">Let&rsquo;s talk</a>
     </div>
   </header>
 
-  <section class="section" id="about">
-    <div class="container about-grid">
-      <div class="about-photo reveal">
-        <div class="about-photo__frame">
-          <img src="images/profile.jpeg" alt="Sandeep Sharma" loading="lazy">
-        </div>
-      </div>
-      <div class="about-copy reveal">
-        <span class="eyebrow">About</span>
-        <h2 class="section-title">Building AI systems that ship, not just demo</h2>
-        <p class="about-text">Principal AI Developer/Engineer with 8+ years of experience building production-grade AI systems across enterprise software, supply chain, and manufacturing. Expert in end-to-end AI pipelines, LLMs, RAG, Agentic AI, and MLOps. Currently building AI agents at OpenText. Previously architected an AI-powered supply chain decarbonisation platform at Mavarick, combining GPT-4o reasoning, vector search over 135 industry documents, multi-stage constraint validation, and a production FastAPI backend — delivering ranked, cited decarbonisation recommendations from raw emissions data in under 2 minutes.</p>
-        <div class="about-facts">
-          <span>📍 Carrigaline, Co. Cork, Ireland</span>
-          <span>💼 Principal AI Developer/Engineer @ OpenText</span>
-        </div>
-        <div class="stat-row">
-          <div class="stat"><span class="stat__num" data-target="8">0</span><span class="stat__label">Years Experience</span></div>
-          <div class="stat"><span class="stat__num" data-target="135">0</span><span class="stat__label">Docs in RAG KB</span></div>
-          <div class="stat"><span class="stat__num" data-target="133">0</span><span class="stat__label">Constraint Rules</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <!-- ============ FLOATING PILL NAV (stays) ============ -->
+  <nav class="pillnav" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#build">What I Build</a>
+    <a href="#work">Work</a>
+    <a href="#journey">Journey</a>
+    <a href="#stack">Stack</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-  <section class="section trusted" id="trusted">
-    <div class="container">
-      <p class="trusted__label reveal">Companies I&rsquo;ve worked with</p>
-      <div class="trusted__row reveal">
-        <span>OpenText</span><span>Mavarick</span><span>PepsiCo</span><span>Johnson Controls</span><span>Dell</span><span>Tata Consultancy Services</span>
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__halo" aria-hidden="true"></div>
+      <div class="hero__content">
+        <span class="badge reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>Building AI agents at OpenText</span>
+        <h1 class="h-display heading-gradient reveal">AI That Ships</h1>
+        <p class="hero__sub reveal">Principal AI Engineer &middot; Agentic AI &amp; GenAI</p>
+        <p class="hero__lead reveal">I design LLM, RAG and agentic systems that leave the demo stage and run in production&nbsp;&mdash; measured, reliable and useful.</p>
+        <div class="reveal"><a href="#work" class="btn btn--glow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>See my work</a></div>
       </div>
-    </div>
-  </section>
 
-  <section class="section section--alt" id="what-i-do">
-    <div class="container">
-      <span class="eyebrow reveal">What I Do</span>
-      <h2 class="section-title reveal">AI systems that actually ship to production</h2>
-      <div class="bento reveal stagger">
-        <article class="bento-card rchild">
-          <div class="bento-card__glow bento-card__glow--1"></div>
-          <span class="bento-card__num">01</span>
+      <div class="hero__globe" aria-hidden="true">
+        <canvas class="globe" data-globe="hero"></canvas>
+        <span class="beam beam--1"></span><span class="beam beam--2"></span><span class="beam beam--3"></span>
+      </div>
+
+      <!-- agent console mockup -->
+      <div class="frame frame--hero reveal" aria-label="Example agent run in an agent console">
+        <div class="frame__glow" aria-hidden="true"></div>
+        <div class="console">
+          <aside class="console__side">
+            <div class="console__brand"><span class="brand__mark brand__mark--sm">S</span>agent-console</div>
+            <ul>
+              <li class="is-active"><i></i>Runs</li>
+              <li><i></i>Tools (MCP)</li>
+              <li><i></i>Knowledge base</li>
+              <li><i></i>Evaluations</li>
+              <li><i></i>Deployments</li>
+            </ul>
+          </aside>
+          <div class="console__main">
+            <div class="console__bar">
+              <span>Runs / <b>openapi-to-mcp</b></span>
+              <span class="status-dot">Agent running</span>
+            </div>
+            <div class="console__card">
+              <p class="console__hello">Good morning, Sandeep</p>
+              <div class="console__row">
+                <div>
+                  <p class="console__big">All tools verified</p>
+                  <p class="console__muted">Generated MCP server &middot; Python &middot; self-tested</p>
+                </div>
+                <div class="console__chips"><span class="chip chip--on">Generate</span><span class="chip">Launch</span><span class="chip">Test</span><span class="chip">Repair</span></div>
+              </div>
+              <ol class="console__log" id="console-log"></ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT / AT A GLANCE ============ -->
+    <section class="glance section" id="about">
+      <div class="glance__copy">
+        <span class="badge reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/></svg>About me</span>
+        <h2 class="h-section heading-gradient reveal">Systems that<br>Outperform the Demo.</h2>
+        <p class="glance__text reveal">I&rsquo;m Sandeep, a Principal AI Engineer in Cork, Ireland. I&rsquo;m a genuine Agentic AI and GenAI enthusiast who loves turning new ideas into systems people actually use. Away from the keyboard you&rsquo;ll find me on the cricket pitch or at the table-tennis table.</p>
+        <div class="btn-row reveal">
+          <a class="btn btn--glow btn--sm" href="resume.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download resume</a>
+          <a class="btn btn--ghost btn--sm" href="https://www.linkedin.com/in/sandyeepsharma/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="glance__visual" aria-hidden="true">
+        <canvas class="globe" data-globe="big"></canvas>
+      </div>
+      <ul class="statlist">
+        <li class="reveal"><span class="statlist__ic">◷</span><b><span data-count="8">0</span>+</b><em>Years building AI</em></li>
+        <li class="reveal"><span class="statlist__ic">◈</span><b><span data-count="6">0</span></b><em>Companies</em></li>
+        <li class="reveal"><span class="statlist__ic">◎</span><b><span data-count="15">0</span>+</b><em>Markets forecast</em></li>
+        <li class="reveal"><span class="statlist__ic">↗</span><b><span data-count="82">0</span>%</b><em>Forecast accuracy</em></li>
+        <li class="reveal"><span class="statlist__ic">⚡</span><b>&lt;2 min</b><em>To cited answers</em></li>
+      </ul>
+    </section>
+
+    <!-- ============ LOGO STRIP ============ -->
+    <section class="logos" aria-label="Companies I have worked with">
+      <p>Companies I&rsquo;ve built with</p>
+      <div class="marquee"><div class="marquee__track">
+        <span>OpenText</span><span>Mavarick</span><span>PepsiCo</span><span>Johnson Controls</span><span>Dell Technologies</span><span>Tata Consultancy Services</span>
+        <span aria-hidden="true">OpenText</span><span aria-hidden="true">Mavarick</span><span aria-hidden="true">PepsiCo</span><span aria-hidden="true">Johnson Controls</span><span aria-hidden="true">Dell Technologies</span><span aria-hidden="true">Tata Consultancy Services</span>
+      </div></div>
+    </section>
+
+    <!-- ============ WHAT I BUILD (gateway) ============ -->
+    <section class="gateway section" id="build">
+      <h2 class="h-section heading-gradient center reveal">From Idea to Production,<br>One Agent Away.</h2>
+      <div class="gateway__grid">
+        <canvas class="dotmatrix" aria-hidden="true"></canvas>
+        <div class="gateway__col">
+          <article class="gcard reveal">
+            <span class="gcard__ic gcard__ic--green"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3"/></svg></span>
+            <div><h3>Agentic AI</h3><p>Agents that plan, call tools and check their own work.</p><a class="pill" href="#work">Building now</a></div>
+          </article>
+          <article class="gcard reveal">
+            <span class="gcard__ic gcard__ic--mono"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 17h16M7 4v6M17 14v6"/></svg></span>
+            <div><h3>MCP Servers</h3><p>Turning any API into tools an LLM can safely use.</p><a class="pill" href="https://github.com/SandyeepSharma/api-to-mcp" target="_blank" rel="noopener">View repo</a></div>
+          </article>
+          <article class="gcard gcard--amber reveal">
+            <span class="gcard__ic gcard__ic--amber"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></span>
+            <div><h3>Forecasting</h3><p>Ensembles of ARIMA, XGBoost and LSTM for demand planning.</p><a class="pill pill--amber" href="#journey">Learn more</a></div>
+          </article>
+        </div>
+        <div class="gateway__col">
+          <article class="gcard reveal">
+            <span class="gcard__ic gcard__ic--green"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H8l-4 4z"/></svg></span>
+            <div><h3>RAG &amp; GenAI</h3><p>Grounded, cited answers over real enterprise documents.</p><a class="pill" href="#work">See projects</a></div>
+          </article>
+          <article class="gcard gcard--blue reveal">
+            <span class="gcard__ic gcard__ic--blue"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span>
+            <div><h3>LLM Fine-tuning</h3><p>PEFT and LoRA to adapt open models to a business domain.</p><a class="pill pill--blue" href="#stack">Explore stack</a></div>
+          </article>
+          <article class="gcard reveal">
+            <span class="gcard__ic gcard__ic--green"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5zM3 13l9 5 9-5"/></svg></span>
+            <div><h3>MLOps</h3><p>FastAPI services, CI/CD, caching and retries that hold up.</p><a class="pill" href="#stack">How I ship</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK TABLE ============ -->
+    <section class="work section" id="work">
+      <span class="badge center-block reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v13H4zM9 7V4h6v3"/></svg>Selected work</span>
+      <h2 class="h-section heading-gradient center reveal">Real Problems. Shipped Systems.</h2>
+      <p class="section-lead center reveal">A selection of what I&rsquo;ve built across enterprise software, supply chain and manufacturing.</p>
+
+      <div class="frame frame--table reveal">
+        <div class="frame__glow" aria-hidden="true"></div>
+        <div class="table" role="table" aria-label="Selected projects">
+          <div class="table__row table__head" role="row">
+            <span role="columnheader">Project</span><span role="columnheader">Stack</span><span role="columnheader">Year</span><span role="columnheader">Status</span><span role="columnheader" class="ta-r">Area</span>
+          </div>
+          <a class="table__row" role="row" href="https://github.com/SandyeepSharma/api-to-mcp" target="_blank" rel="noopener">
+            <span class="proj"><i class="proj__ic" style="--c:#1fe0a0">M</i><span><b>api-to-mcp</b><small>OpenAPI spec &rarr; self-verified MCP server</small></span></span>
+            <span>LangGraph &middot; MCP</span><span>2026</span><span><em class="live">Open source</em></span><span class="ta-r">Agentic AI <i class="chev">›</i></span>
+          </a>
+          <div class="table__row" role="row">
+            <span class="proj"><i class="proj__ic" style="--c:#5ee08a">D</i><span><b>Decarbonisation platform</b><small>Mavarick &middot; ranked, cited recommendations</small></span></span>
+            <span>GPT-4o &middot; RAG</span><span>2026</span><span><em class="live">Shipped</em></span><span class="ta-r">GenAI <i class="chev">›</i></span>
+          </div>
+          <div class="table__row" role="row">
+            <span class="proj"><i class="proj__ic" style="--c:#3aa0ff">F</i><span><b>Demand forecasting</b><small>PepsiCo &middot; 15+ markets</small></span></span>
+            <span>XGBoost &middot; LSTM</span><span>2025</span><span><em class="live">Shipped</em></span><span class="ta-r">Forecasting <i class="chev">›</i></span>
+          </div>
+          <div class="table__row" role="row">
+            <span class="proj"><i class="proj__ic" style="--c:#ff8a3d">R</i><span><b>Fire-safety RAG chatbot</b><small>Johnson Controls &middot; logs &amp; inventory</small></span></span>
+            <span>Mistral 7B &middot; LoRA</span><span>2023</span><span><em class="live">Shipped</em></span><span class="ta-r">RAG <i class="chev">›</i></span>
+          </div>
+          <div class="table__row" role="row">
+            <span class="proj"><i class="proj__ic" style="--c:#f5c542">S</i><span><b>Document summarisation</b><small>Johnson Controls &middot; inspection reports</small></span></span>
+            <span>BART &middot; BERT</span><span>2023</span><span><em class="live">Shipped</em></span><span class="ta-r">NLP <i class="chev">›</i></span>
+          </div>
+          <div class="table__row" role="row">
+            <span class="proj"><i class="proj__ic" style="--c:#8f7bff">C</i><span><b>Customer insight NLP</b><small>Dell &middot; root-cause of dissatisfaction</small></span></span>
+            <span>BERT &middot; LDA</span><span>2021</span><span><em class="live">Shipped</em></span><span class="ta-r">NLP <i class="chev">›</i></span>
+          </div>
+          <a class="table__row" role="row" href="https://github.com/SandyeepSharma/Resume-Screening" target="_blank" rel="noopener">
+            <span class="proj"><i class="proj__ic" style="--c:#e8ecf5">R</i><span><b>Resume-Screening</b><small>Ranking CVs against a job description</small></span></span>
+            <span>NLP &middot; Python</span><span>2024</span><span><em class="live">Open source</em></span><span class="ta-r">NLP <i class="chev">›</i></span>
+          </a>
+        </div>
+      </div>
+      <p class="footnote center">Client work is described at a high level; details are shared with permission only.</p>
+    </section>
+
+    <!-- ============ JOURNEY (stepper) ============ -->
+    <section class="journey section" id="journey">
+      <div class="journey__head">
+        <span class="badge reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 10 8l4 6 2-3 4 9z"/></svg>My journey</span>
+        <h2 class="h-section heading-gradient reveal">From Engineering<br>to Agentic AI.</h2>
+      </div>
+      <div class="journey__body">
+        <div class="journey__visual" aria-hidden="true"><canvas class="globe" data-globe="journey"></canvas></div>
+        <ol class="stepper">
+          <li class="stepper__bar" aria-hidden="true"><span></span></li>
+          <li class="step"><i>1</i><div><small>2012 &ndash; 2016</small><h3>BTech, Electrical Engineering</h3><p>India. Where the love for systems and problem-solving began.</p></div></li>
+          <li class="step"><i>2</i><div><small>2016 &ndash; 2019</small><h3>Tata Consultancy Services</h3><p>Data Scientist &amp; Analyst. FAQ chatbots, fraud anomaly detection and an AI product for fault and impact analysis.</p></div></li>
+          <li class="step"><i>3</i><div><small>2019 &ndash; 2020</small><h3>MTU Cork &mdash; MSc Data Science &amp; Analytics</h3><p>Moved to Ireland and went deep on machine learning and analytics.</p></div></li>
+          <li class="step"><i>4</i><div><small>2020 &ndash; 2022</small><h3>Dell Technologies</h3><p>Senior Data Analyst &amp; Scientist. BERT and LDA for customer insight, forum routing and an early-warning system.</p></div></li>
+          <li class="step"><i>5</i><div><small>2022 &ndash; 2024</small><h3>Johnson Controls</h3><p>Led data science for fire-detection SaaS: RAG chatbot, BART summarisation and BERT classifiers.</p></div></li>
+          <li class="step"><i>6</i><div><small>2024 &ndash; 2026</small><h3>PepsiCo</h3><p>Supply-chain data science. Demand forecasting across 15+ markets and a fine-tuned business chatbot.</p></div></li>
+          <li class="step"><i>7</i><div><small>2026</small><h3>Mavarick</h3><p>Lead AI Engineer. End-to-end GenAI decarbonisation platform with RAG and a constraint engine.</p></div></li>
+          <li class="step step--now"><i>8</i><div><small>2026 &ndash; Present</small><h3>OpenText</h3><p>Principal AI Engineer, building AI agents and agentic workflows for the enterprise.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ AI ORB / CHAT ============ -->
+    <section class="orb section" id="agent">
+      <div class="orb__glow" aria-hidden="true"></div>
+      <div class="orb__ball" aria-hidden="true"></div>
+      <span class="badge badge--violet center-block reveal"><i class="vdot"></i>Guided by AI</span>
+      <h2 class="h-section heading-gradient center reveal">Agentic AI, End to End</h2>
+      <p class="section-lead center reveal">From a question to a verified answer.<br>Inside a single conversation.</p>
+
+      <div class="frame frame--violet reveal">
+        <div class="frame__glow" aria-hidden="true"></div>
+        <div class="chat">
+          <aside class="chat__side">
+            <div class="chat__title"><span class="chat__ic">◌</span>Ask Sandeep <span class="tag">demo</span></div>
+            <a class="chat__new" href="mailto:sandyeep70@gmail.com">+ Ask the real me</a>
+            <ul>
+              <li class="is-active">What do you build?</li>
+              <li>How do you make agents reliable?</li>
+              <li>What do you do for fun?</li>
+            </ul>
+          </aside>
+          <div class="chat__main" id="chat" aria-live="polite"></div>
+        </div>
+      </div>
+      <p class="footnote center">A scripted preview, not a live model.</p>
+    </section>
+
+    <!-- ============ BENTO: WHAT I DO ============ -->
+    <section class="bento-wrap section" id="services">
+      <span class="badge center-block reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.5 6.5L21 9l-5 4.5L17.5 21 12 17l-5.5 4L8 13.5 3 9l6.5-.5z"/></svg>What I do</span>
+      <h2 class="h-section heading-gradient center reveal">AI Systems Built for Production</h2>
+      <div class="bento">
+        <article class="bcard bcard--a reveal">
+          <div class="bcard__art art-rag" aria-hidden="true"><span class="doc"></span><span class="doc"></span><span class="doc"></span><span class="node"></span></div>
           <h3>GenAI &amp; RAG Pipelines</h3>
-          <p>LLM reasoning, vector search, and grounded citations over real industry documents.</p>
+          <p>LLM reasoning, vector search and grounded citations over real industry documents.</p>
         </article>
-        <article class="bento-card rchild">
-          <div class="bento-card__glow bento-card__glow--2"></div>
-          <span class="bento-card__num">02</span>
-          <h3>MLOps &amp; Production Deployment</h3>
-          <p>FastAPI backends, caching, retries, CI/CD, and cloud-native ML systems.</p>
+        <article class="bcard bcard--b reveal">
+          <h3>Agentic Workflows &amp; MCP</h3>
+          <p>Agents that plan, call tools through MCP, verify results and repair their own failures.</p>
+          <div class="bcard__art art-agent" aria-hidden="true"><span class="lens">+</span><span class="screen">AI</span></div>
         </article>
-        <article class="bento-card rchild">
-          <div class="bento-card__glow bento-card__glow--3"></div>
-          <span class="bento-card__num">03</span>
-          <h3>Constraint Validation &amp; Compliance</h3>
-          <p>Rule engines that check every AI recommendation against real-world regulation.</p>
+        <article class="bcard bcard--c reveal">
+          <div class="bcard__art art-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><em>+82%</em></div>
+          <h3>MLOps &amp; Production</h3>
+          <p>FastAPI backends, caching, retries, CI/CD and cloud-native ML on AWS and Azure.</p>
         </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="work">
-    <div class="container">
-      <span class="eyebrow reveal">Featured Work</span>
-      <h2 class="section-title reveal">Systems built to ship, not to demo</h2>
-      <div class="work-grid reveal stagger">
-        <article class="work-card rchild work-card--1">
-          <div class="work-card__scrim"></div>
-          <div class="work-card__body">
-            <h3>api-to-mcp — Agentic Code Generation</h3>
-            <p>A LangGraph agent that turns any OpenAPI spec into a self-verified MCP server (Python or TypeScript). It launches the code it writes, calls every tool, and repairs failures in a fix loop — generation with verification, not one-shot prompting.</p>
-            <div class="work-card__tags"><span>LangGraph</span><span>MCP</span><span>OpenAI</span></div>
-          </div>
-        </article>
-        <article class="work-card rchild work-card--2">
-          <div class="work-card__scrim"></div>
-          <div class="work-card__body">
-            <h3>Demand Forecasting</h3>
-            <p>Forecast accuracy improved from 55% to 82% across 15+ markets using ARIMA, XGBoost, and LSTM ensembles. PepsiCo.</p>
-            <div class="work-card__tags"><span>XGBoost</span><span>LSTM</span><span>Power BI</span></div>
-          </div>
-        </article>
-        <article class="work-card rchild work-card--3">
-          <div class="work-card__scrim"></div>
-          <div class="work-card__body">
-            <h3>RAG Chatbot for Fire Safety Ops</h3>
-            <p>Conversational chatbot over inventory and real-time logs using Mistral 7B and Falcon 40B with PEFT/LoRA fine-tuning. Johnson Controls.</p>
-            <div class="work-card__tags"><span>Mistral 7B</span><span>LangChain</span><span>LoRA</span></div>
-          </div>
+        <article class="bcard bcard--d reveal">
+          <div class="bcard__art art-check" aria-hidden="true"><span>✓</span><span>✓</span><span>✓</span><span>!</span></div>
+          <h3>Validation &amp; Guardrails</h3>
+          <p>Rule engines and evaluations that check every AI recommendation before it reaches a user.</p>
         </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="stack">
-    <div class="container">
-      <span class="eyebrow reveal">Tech Stack</span>
-      <h2 class="section-title reveal">The stack I build with</h2>
-      <div class="orbit reveal stagger">
-        <div class="orbit-item rchild">Python</div>
-        <div class="orbit-item rchild">LangChain</div>
-        <div class="orbit-item rchild">GPT-4o</div>
-        <div class="orbit-item rchild">MongoDB</div>
-        <div class="orbit-item rchild">AWS</div>
-        <div class="orbit-item rchild">Docker</div>
-        <div class="orbit-item rchild">FastAPI</div>
-        <div class="orbit-item rchild">PyTorch</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--alt" id="experience">
-    <div class="container">
-      <span class="eyebrow reveal">Experience</span>
-      <h2 class="section-title reveal">Where I&rsquo;ve built this</h2>
-      <div class="timeline">
-        <article class="timeline-item reveal">
-          <div class="timeline-item__meta"><span class="timeline-item__role">Principal AI Developer/Engineer</span><span class="timeline-item__org">OpenText &middot; Aug 2026 &ndash; Present</span></div>
-          <ul class="timeline-item__points">
-            <li>Building AI agents and agentic workflows for enterprise use cases.</li>
-            <li>Applying production GenAI and LLM engineering experience from prior roles to agent-based systems.</li>
-          </ul>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-item__meta"><span class="timeline-item__role">Lead AI Engineer</span><span class="timeline-item__org">Mavarick &middot; Mar 2026 &ndash; Aug 2026</span></div>
-          <ul class="timeline-item__points">
-            <li>Architected an end-to-end 4-stage decarbonisation pipeline (hotspot detection, lever generation, constraint validation, evaluation/ranking) delivering recommendations in under 2 minutes.</li>
-            <li>Built a RAG knowledge base over 135 industry PDFs (23,170 chunks) using sentence-transformers and MongoDB Atlas vector search.</li>
-            <li>Designed a 133-rule constraint validation engine combining GPT-4o entity extraction with four pure-Python validator classes.</li>
-            <li>Deployed a production FastAPI backend with parallel processing, response caching, and exponential-backoff retry logic.</li>
-          </ul>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-item__meta"><span class="timeline-item__role">SC Data Scientist</span><span class="timeline-item__org">PepsiCo PGCS &middot; Jul 2024 &ndash; Mar 2026</span></div>
-          <ul class="timeline-item__points">
-            <li>Lead Data Science entity for the Supply Chain Demand Planning team.</li>
-            <li>Built RAG pipelines and a fine-tuned (PEFT/LoRA) business chatbot using LangChain and Hugging Face.</li>
-            <li>Developed a demand forecasting tool combining ARIMA, SARIMA, Prophet, XGBoost, and LSTM/GRU models.</li>
-            <li>Increased forecast accuracy from 55% to 82% across 15+ markets.</li>
-          </ul>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-item__meta"><span class="timeline-item__role">Data Scientist and Analyst</span><span class="timeline-item__org">Johnson Controls &middot; May 2022 &ndash; Feb 2024</span></div>
-          <ul class="timeline-item__points">
-            <li>Led data science and AI for fire-detection SaaS products.</li>
-            <li>Built a RAG chatbot with Mistral 7B and Falcon 40B, integrated with inventory management and real-time log analysis.</li>
-            <li>Automated document summarisation with BART, cutting summarisation time by 60% at 95% accuracy.</li>
-            <li>Fine-tuned a BERT model to classify device failure reasons from inspector notes.</li>
-          </ul>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-item__meta"><span class="timeline-item__role">Senior Data Analyst &amp; Scientist</span><span class="timeline-item__org">Dell Technologies &middot; Jul 2020 &ndash; May 2022</span></div>
-          <ul class="timeline-item__points">
-            <li>Used RNN and BERT for root-cause analysis of customer dissatisfaction in support conversations.</li>
-            <li>Applied LDA topic modelling to identify frequent complaint types across social channels.</li>
-            <li>Built a bi-directional LSTM/TF-IDF classifier to route community-forum posts.</li>
-            <li>Built an Early Warning System for volume and staffing capacity gaps.</li>
-          </ul>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-item__meta"><span class="timeline-item__role">Data Scientist and Analyst</span><span class="timeline-item__org">Tata Consultancy Services &middot; Dec 2016 &ndash; Sep 2019</span></div>
-          <ul class="timeline-item__points">
-            <li>Built a real-time FAQ chatbot using bag-of-words embeddings and bi-directional LSTM sentiment analysis.</li>
-            <li>Built a 1-class SVM anomaly-detection model for banking fraud, plus baseline tree/ensemble models.</li>
-            <li>Built an AI product automating Fault Analysis, Impact Analysis, and What-If Analysis for clients.</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="skills">
-    <div class="container">
-      <span class="eyebrow reveal">Skills</span>
-      <h2 class="section-title reveal">Core competencies</h2>
-      <div class="skills-grid">
-        <div class="skills-cat reveal">
-          <h3>Machine Learning &amp; AI</h3>
-          <div class="chip-row stagger"><span class="chip rchild">PyTorch</span><span class="chip rchild">TensorFlow</span><span class="chip rchild">NLP</span><span class="chip rchild">Embeddings</span></div>
-        </div>
-        <div class="skills-cat reveal">
-          <h3>GenAI</h3>
-          <div class="chip-row stagger"><span class="chip rchild">LLMs</span><span class="chip rchild">LangChain</span><span class="chip rchild">LangGraph</span><span class="chip rchild">RAG</span><span class="chip rchild">Agentic AI</span><span class="chip rchild">OpenAI</span><span class="chip rchild">Anthropic</span><span class="chip rchild">MCP</span><span class="chip rchild">PEFT</span><span class="chip rchild">LoRA</span></div>
-        </div>
-        <div class="skills-cat reveal">
-          <h3>Programming &amp; Tools</h3>
-          <div class="chip-row stagger"><span class="chip rchild">Python</span><span class="chip rchild">R</span><span class="chip rchild">Java</span><span class="chip rchild">Pandas</span><span class="chip rchild">NumPy</span><span class="chip rchild">Scikit-learn</span><span class="chip rchild">PySpark</span><span class="chip rchild">AWS</span><span class="chip rchild">SageMaker</span></div>
-        </div>
-        <div class="skills-cat reveal">
-          <h3>LLM Models</h3>
-          <div class="chip-row stagger"><span class="chip rchild">OpenAI</span><span class="chip rchild">Anthropic</span><span class="chip rchild">Google Gemini</span><span class="chip rchild">Hugging Face</span><span class="chip rchild">MCP</span></div>
-        </div>
-        <div class="skills-cat reveal">
-          <h3>Databases</h3>
-          <div class="chip-row stagger"><span class="chip rchild">SQL</span><span class="chip rchild">Postgres</span><span class="chip rchild">Redis</span><span class="chip rchild">NoSQL</span><span class="chip rchild">FAISS</span><span class="chip rchild">Pinecone</span><span class="chip rchild">MongoDB Atlas</span><span class="chip rchild">ChromaDB</span></div>
-        </div>
-        <div class="skills-cat reveal">
-          <h3>MLOps &amp; Automation</h3>
-          <div class="chip-row stagger"><span class="chip rchild">Git</span><span class="chip rchild">Docker</span><span class="chip rchild">CI/CD</span><span class="chip rchild">Jenkins</span><span class="chip rchild">Kubernetes</span><span class="chip rchild">FastAPI</span><span class="chip rchild">uvicorn</span></div>
-        </div>
-        <div class="skills-cat reveal">
-          <h3>Visualization &amp; Analytics</h3>
-          <div class="chip-row stagger"><span class="chip rchild">Power BI</span><span class="chip rchild">Matplotlib</span><span class="chip rchild">Seaborn</span><span class="chip rchild">Excel</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--alt" id="education">
-    <div class="container edu-grid">
-      <div class="edu-col reveal">
-        <span class="eyebrow">Education</span>
-        <h2 class="section-title">Education</h2>
-        <div class="edu-item">
-          <h3>MSc Data Science &amp; Analytics</h3>
-          <p>Munster Technological University (MTU), Cork &middot; 2019 &ndash; 2020</p>
-        </div>
-        <div class="edu-item">
-          <h3>BTech Electrical Engineering</h3>
-          <p>India &middot; 2012 &ndash; 2016</p>
-        </div>
-        <div class="edu-highlights">
+    <!-- ============ STACK (split with panel) ============ -->
+    <section class="stack section" id="stack">
+      <div class="stack__copy">
+        <span class="badge reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5zM3 13l9 5 9-5"/></svg>Tech stack</span>
+        <h2 class="h-section heading-gradient reveal">My whole stack,<br>in one place.</h2>
+        <p class="glance__text reveal">The tools I reach for to take an idea from notebook to production.</p>
+        <div class="creds reveal">
           <span>🏆 2nd place, FDC Hackathon</span>
           <span>🏆 Runner-up, JCI Tech-Innovation</span>
+          <span>🎓 Google Cloud Generative AI</span>
+          <span>🎓 Data Analytics on AWS</span>
         </div>
       </div>
-      <div class="edu-col reveal">
-        <span class="eyebrow">Certifications</span>
-        <h2 class="section-title">Certifications</h2>
-        <ul class="cert-list">
-          <li>Google Cloud Generative AI</li>
-          <li>Sentiment Analysis using BERT</li>
-          <li>SQL Certification &mdash; HackerRank</li>
-          <li>Data Analytics on AWS</li>
-          <li>Visualizing Citibike Trips with Tableau</li>
-          <li>Visual ML with Yellowbrick</li>
-        </ul>
+      <div class="frame frame--side reveal">
+        <div class="frame__glow" aria-hidden="true"></div>
+        <div class="panel">
+          <h3>Skills</h3>
+          <p class="panel__muted">Toggle a group to highlight it.</p>
+          <div class="panel__groups">
+            <div class="group is-on"><div class="group__head"><b>GenAI &amp; Agents</b><button class="switch" aria-pressed="true" aria-label="Highlight GenAI and Agents"></button></div>
+              <div class="chips"><span>LLMs</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Agentic AI</span><span>MCP</span><span>OpenAI</span><span>Anthropic</span><span>Gemini</span><span>Hugging Face</span><span>PEFT / LoRA</span></div></div>
+            <div class="group"><div class="group__head"><b>Machine Learning</b><button class="switch" aria-pressed="false" aria-label="Highlight Machine Learning"></button></div>
+              <div class="chips"><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>XGBoost</span><span>NLP</span><span>Embeddings</span><span>Forecasting</span></div></div>
+            <div class="group"><div class="group__head"><b>Data &amp; Vector Stores</b><button class="switch" aria-pressed="false" aria-label="Highlight Data and Vector Stores"></button></div>
+              <div class="chips"><span>Python</span><span>SQL</span><span>Postgres</span><span>MongoDB Atlas</span><span>Redis</span><span>FAISS</span><span>Pinecone</span><span>ChromaDB</span><span>PySpark</span></div></div>
+            <div class="group"><div class="group__head"><b>MLOps &amp; Cloud</b><button class="switch" aria-pressed="false" aria-label="Highlight MLOps and Cloud"></button></div>
+              <div class="chips"><span>FastAPI</span><span>Docker</span><span>Kubernetes</span><span>CI/CD</span><span>Jenkins</span><span>AWS</span><span>SageMaker</span><span>Azure</span><span>Power BI</span></div></div>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section cta-banner" id="contact">
-    <div class="container cta-banner__inner reveal">
-      <h2>Let&rsquo;s build something that ships</h2>
-      <p>Open to consulting and speaking on applied GenAI and agentic AI in the enterprise.</p>
-      <a class="hero-cta" href="mailto:sandyeep70@gmail.com">Get in Touch →</a>
-    </div>
-  </section>
+    <!-- ============ CONTACT CTA ============ -->
+    <section class="contact section" id="contact">
+      <div class="cta reveal">
+        <div class="cta__copy">
+          <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg>Open to conversations</span>
+          <h2 class="h-section heading-gradient">Let&rsquo;s build something<br>that ships.</h2>
+          <p>Happy to talk about Agentic AI, RAG in production, MCP, speaking and consulting. Or cricket.</p>
+          <div class="btn-row">
+            <a class="btn btn--glow" href="mailto:sandyeep70@gmail.com">Get in touch</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/sandyeepsharma/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn--ghost" href="https://github.com/SandyeepSharma" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <div class="cta__photo">
+          <img src="images/about.jpeg" alt="Sandeep Sharma smiling outdoors in Cork" loading="lazy">
+          <span class="cta__tag">🏏 Cricket &middot; 🏓 Table tennis</span>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="footer">
-    <div class="container footer__inner">
-      <span>&copy; <span id="footer-year"></span> Sandeep Sharma</span>
-      <div class="footer__links">
+    <div class="footer__inner">
+      <a href="#hero" class="brand"><span class="brand__mark">S</span><span class="brand__name">SANDEEP<span>SHARMA</span></span></a>
+      <nav class="footer__links" aria-label="Footer">
         <a href="mailto:sandyeep70@gmail.com">Email</a>
         <a href="tel:+353894025075">+353 89 402 5075</a>
         <a href="https://www.linkedin.com/in/sandyeepsharma/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/SandyeepSharma" target="_blank" rel="noopener">GitHub</a>
         <a href="https://medium.com/@sandyeep70" target="_blank" rel="noopener">Medium</a>
-      </div>
+      </nav>
+      <p class="footer__copy">&copy; <span id="year"></span> Sandeep Sharma &middot; Carrigaline, Co. Cork, Ireland</p>
     </div>
   </footer>
 
-  <!-- SECTION_INSERT_POINT -->
-
+  <script src="js/globe.js" defer></script>
   <script src="js/main.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-  <script src="js/hero-graph.js" defer></script>
-  <!-- SCRIPTS_INSERT_POINT -->
 </body>
 </html>
